@@ -1,0 +1,24 @@
+.rgen{
+    font-family: 'Arial', sans-serif;
+    font-size: 14px;
+    background-color: #ff0000;
+    color: greenyellow;
+    font-family:'Times New Roman', Times, serif;
+}
+.rgen ul {
+    list-style-type: circle;
+    margin-left: 1.5em;
+}
+h1, h2, h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rgen img {
+    display: block;
+    width: 300px;
+    height: auto;
+}
+hr {
+    border: 2px solid rgb(246, 255, 0);
+}
